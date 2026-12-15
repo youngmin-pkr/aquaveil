@@ -109,19 +109,6 @@
     ['pointerdown', 'keydown'].forEach(e => range.addEventListener(e, () => cmp.dataset.touched = 1, { once: true }));
   }
 
-  /* 5. 경고 단계: 오른쪽 리스트를 누르면 왼쪽 이미지가 부드럽게 바뀜 */
-  const wl = $('#warnList'), wi = $('#warnImg');
-  if (wl && wi) {
-    const rows = $$('.wrow', wl), slides = $$('.warn__slide', wi);
-    const setI = i => {
-      rows.forEach((r, k) => { r.classList.toggle('is-open', k === i); $('button', r).setAttribute('aria-expanded', k === i); });
-      slides.forEach((sl, k) => sl.classList.toggle('is-on', k === i));
-      $('#warnTagNo').textContent = 'STAGE ' + (i + 1);
-      $('#warnTagTx').textContent = $('b', rows[i]).textContent;
-    };
-    rows.forEach((r, i) => $('button', r).addEventListener('click', () => setI(i)));
-  }
-
   /* 6. 앵커 이동 시 네비 가림 보정 */
   $$('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
     const t = $(a.getAttribute('href')); if (!t || a.getAttribute('href') === '#buy' && a.hasAttribute('onclick')) return;

@@ -98,7 +98,7 @@ a few tiny bubbles, bright and cooling, 16:9, 2560×1440, no objects, no text.
 ---
 
 ## 9~11. 경고 섹션(WARNING) 단계별 이미지 — `assets/img/`
-- 비율 5:4, 1500×1200 이상, 3장은 **같은 톤·같은 확대율**로 (앞서 만든 `barrier-damaged` 이미지를 첨부하고 "같은 스타일로" 요청)
+- 비율 4:3, 1200×900 이상, 3장은 **같은 톤·같은 확대율**로 (앞서 만든 `barrier-damaged` 이미지를 첨부하고 "같은 스타일로" 요청)
 - 사람 얼굴 없이 피부 매크로로 통일
 
 | 파일 | 단계 |
@@ -108,9 +108,9 @@ a few tiny bubbles, bright and cooling, 16:9, 2560×1440, no objects, no text.
 | stage-3-wrinkle.webp | 건조 잔주름 · 탄력 저하 |
 
 ```
-(stage-1) Use the attached image as a style reference. Stylized macro of dry skin surface: matte peach-pink skin with lifting white flakes at the edges of cells, fine dry cracks, a few tiny water droplets evaporating upward. Soft diffused light, no text, no people. 5:4.
+(stage-1) Use the attached image as a style reference. Stylized macro of dry skin surface: matte peach-pink skin with lifting white flakes at the edges of cells, fine dry cracks, a few tiny water droplets evaporating upward. Soft diffused light, no text, no people. 4:3.
 
-(stage-2) Same style, same camera and zoom. Skin surface with visible redness and irritation: patches of rosy red, slightly swollen texture, thin red capillary tint, faint flaking. Warm tone, soft light, no text, no people. 5:4.
+(stage-2) Same style, same camera and zoom. Skin surface with visible redness and irritation: patches of rosy red, slightly swollen texture, thin red capillary tint, faint flaking. Warm tone, soft light, no text, no people. 4:3.
 
-(stage-3) Same style, same camera and zoom. Dull dry skin surface with fine lines and shallow wrinkles forming a net pattern, slightly sagging texture, desaturated peach-beige tone, soft side light. No text, no people. 5:4.
+(stage-3) Same style, same camera and zoom. Dull dry skin surface with fine lines and shallow wrinkles forming a net pattern, slightly sagging texture, desaturated peach-beige tone, soft side light. No text, no people. 4:3.
 ```
