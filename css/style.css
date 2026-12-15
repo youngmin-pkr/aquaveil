@@ -320,3 +320,19 @@ em.serif,.h2 em.serif,.h3 em.serif,.hero__title em.serif,.sat h4 em.serif,.h2--l
 .hero__title,.hero.has-video .hero__title{font-size:clamp(36px,4.9vw,68px)}
 
 .sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* ---- flat colors: no background gradients (hero bottom fade only, to join the next section) ---- */
+.sec--sky{background:var(--sky-100)}
+.sec--white{background:#fff}
+.sec--deep{background:#0c4670}
+.sec--sea{background:#0e5a8a}
+.glass{background:rgba(255,255,255,.72)}
+.card{background:#eef8fd}
+.steps li{background:#f1f9fe}
+.orb{background:#fff}
+.sat{background:var(--deep)}
+.meter i::after{background:#bfe6fa}
+.bar i{background:var(--c1,#2b8fd0)}
+.detail__img .product-slot{background:rgba(255,255,255,.08)}
+.texture__img{background:#bfe0f1}
+.points li,.checks li{background:#fff}
