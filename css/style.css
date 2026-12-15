@@ -351,3 +351,9 @@ em.serif,.h2 em.serif,.h3 em.serif,.hero__title em.serif,.sat h4 em.serif,.h2--l
 .wcard__body small{display:block;font-size:11px;letter-spacing:.2em;color:var(--aqua-d);font-weight:700;margin-bottom:6px}
 .wcard__body h3{font-size:19px;font-weight:700;color:var(--navy);margin-bottom:8px}
 .wcard__body p{font-size:14px;color:var(--muted);line-height:1.7}
+
+/* warning header: centered title + subtitle */
+.warn__head,.warn__head .muted{text-align:center}
+.warn__head{grid-template-columns:1fr;justify-items:center}
+@media(min-width:900px){.warn__head{grid-template-columns:1fr;gap:18px}.warn__head .muted{text-align:center;justify-self:center}}
+.warn__head .muted{margin:0 auto;max-width:560px}
