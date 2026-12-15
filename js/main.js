@@ -4,13 +4,24 @@
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* 1. 히어로 영상: 파일이 실제로 재생 가능할 때만 포스터 위로 페이드 인 */
+  /* 1. 히어로 영상: 재생 가능해지면 포스터 위로 페이드 인, 끝나면 부드럽게 다시 시작 */
   const video = $('.hero__video');
+  const hero = $('.hero');
   if (video) {
-    video.addEventListener('canplay', () => {
+    const start = () => {
       video.classList.add('on');
+      hero.classList.add('has-video');
       if (!reduce) video.play().catch(() => {});
-    }, { once: true });
+    };
+    video.addEventListener('canplay', start, { once: true });
+    video.addEventListener('ended', () => {
+      video.classList.add('fade');
+      setTimeout(() => {
+        video.currentTime = 0;
+        video.play().catch(() => {});
+        video.classList.remove('fade');
+      }, 750);
+    });
     video.load();
   }
 
@@ -63,6 +74,12 @@
         const k = parseFloat(el.dataset.parallax);
         el.style.transform = `translate3d(0,${((r.top + r.height / 2) - vh / 2) * -k}px,0)`;
       });
+      // 히어로: 스크롤하면 문구가 은은하게 사라지며 아래 섹션으로 이어짐
+      if (hero && !reduce) {
+        const inner = $('.hero__inner', hero), p = Math.min(Math.max(scrollY / (vh * .55), 0), 1);
+        inner.style.opacity = 1 - p;
+        inner.style.transform = `translate3d(0,${p * -40}px,0)`;
+      }
       // 네비: 내려갈 땐 숨기고 올릴 땐 보이기
       const y = scrollY;
       nav.classList.toggle('hide', y > lastY && y > 240);

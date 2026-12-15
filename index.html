@@ -55,15 +55,14 @@
 <!-- ============ HERO ============ -->
 <section class="hero" aria-label="소개">
   <div class="hero__media" aria-hidden="true">
-    <img class="hero__poster" src="assets/img/hero-water.webp" alt="">
+    <img class="hero__poster" src="assets/img/hero-poster.jpg" alt="">
     <!-- 영상 완성 후 assets/video/hero.mp4 (+ hero.webm) 만 넣으면 자동 재생 -->
-    <video class="hero__video" muted loop playsinline preload="auto" poster="assets/img/hero-water.webp">
+    <video class="hero__video" muted playsinline preload="auto" poster="assets/img/hero-poster.jpg">
       <source src="assets/video/hero.webm" type="video/webm">
       <source src="assets/video/hero.mp4" type="video/mp4">
     </video>
     <div class="hero__veil"></div>
-    <span class="bubble b1"></span><span class="bubble b2"></span><span class="bubble b3"></span><span class="bubble b4"></span>
-  </div>
+      </div>
 
   <div class="hero__inner">
     <div class="hero__copy">
@@ -91,17 +90,18 @@
     </div>
   </div>
 
-  <ul class="stats glass reveal" style="--d:.8s">
-    <li><strong data-count="8" data-suffix="H">8H</strong><span>수분 지속*</span></li>
-    <li><strong data-count="62.4" data-decimals="1" data-prefix="+" data-suffix="%">+62.4%</strong><span>피부 수분량 증가*</span></li>
-    <li><strong data-count="0" data-decimals="2">0.00</strong><span>피부 자극 지수*</span></li>
-  </ul>
-  <a class="scroll-cue" href="#problem" aria-label="아래로 스크롤"><span></span></a>
+  <a class="scroll-cue" href="#problem" aria-label="아래로 스크롤"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a>
 </section>
 
 <!-- ============ PROBLEM ============ -->
-<section class="sec sec--sky arch" id="problem">
+<section class="sec sec--sky sec--flow" id="problem">
   <div class="wrap center">
+  <ul class="stats glass reveal">
+      <li><strong data-count="8" data-suffix="H">8H</strong><span>수분 지속*</span></li>
+      <li><strong data-count="62.4" data-decimals="1" data-prefix="+" data-suffix="%">+62.4%</strong><span>피부 수분량 증가*</span></li>
+      <li><strong data-count="0" data-decimals="2">0.00</strong><span>피부 자극 지수*</span></li>
+    </ul>
+
     <p class="kicker reveal">혹시 나도 여린 피부일까?</p>
     <h2 class="h2 reveal">세안 후 <em class="serif">10분</em>,<br>벌써 당기나요?</h2>
 
