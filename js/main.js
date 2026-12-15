@@ -14,6 +14,12 @@
     video.load();
   }
 
+  /* 1-2. 실제 이미지가 로드되면 임시(placeholder) 그래픽 숨기기 */
+  $$('img[onerror]').forEach(img => {
+    const mark = () => img.parentElement && img.parentElement.classList.add('has-img');
+    if (img.complete && img.naturalWidth) mark(); else img.addEventListener('load', mark);
+  });
+
   /* 2. 스크롤 리빌 + 카운트업 + 차트 */
   const fmt = (n, d) => n.toFixed(d);
   function countUp(el) {
