@@ -121,27 +121,38 @@
 
 <!-- ============ WARNING (stages) ============ -->
 <section class="sec sec--deep arch" id="warning">
-  <div class="wrap narrow">
-    <div class="sec__head center">
-      <p class="kicker kicker--light reveal">WARNING</p>
-      <h2 class="h2 h2--light reveal">‘그냥 건조한 거겠지’<br>방치하는 사이에</h2>
-      <p class="muted muted--light reveal">무너진 장벽은 스스로 회복되기까지 시간이 걸리고, 그동안 피부는 하나씩 더 약해져요.</p>
+  <div class="wrap">
+    <div class="warn__head">
+      <div>
+        <p class="kicker kicker--light reveal">WARNING</p>
+        <h2 class="h2 h2--light reveal">‘그냥 건조한 거겠지’<br>방치하는 사이에</h2>
+      </div>
+      <p class="muted muted--light reveal">무너진 장벽은 스스로 회복되기까지 시간이 걸리고,<br class="pc"> 그동안 피부는 하나씩 더 약해져요.</p>
     </div>
 
-    <ol class="stages" id="stages">
-      <li class="stage is-open reveal">
-        <button type="button" aria-expanded="true"><span>STAGE 1</span><b>당김 · 각질 들뜸</b><i></i></button>
-        <p>세안 후 당김이 오래가고 화장이 뜨기 시작해요. 이 시기가 가장 쉽게 되돌릴 수 있는 때예요.</p>
-      </li>
-      <li class="stage reveal" style="--d:.08s">
-        <button type="button" aria-expanded="false"><span>STAGE 2</span><b>붉어짐 · 예민함</b><i></i></button>
-        <p>작은 자극에도 붉어지고 따가워져요. 평소 쓰던 제품이 갑자기 맞지 않기도 해요.</p>
-      </li>
-      <li class="stage reveal" style="--d:.16s">
-        <button type="button" aria-expanded="false"><span>STAGE 3</span><b>건조 잔주름 · 탄력 저하</b><i></i></button>
-        <p>수분 부족이 길어지면 잔주름이 깊어지고 탄력이 떨어져요. 건조는 단순한 불편이 아니에요.</p>
-      </li>
-    </ol>
+    <div class="warn__grid">
+      <div class="warn__img reveal" id="warnImg" data-active="0">
+        <figure class="warn__slide is-on" data-i="0"><span class="warn__ph">IMG · stage-1-dry</span><img src="assets/img/stage-1-dry.webp" alt="건조하고 각질이 들뜬 피부 단면" onerror="this.remove()"></figure>
+        <figure class="warn__slide" data-i="1"><span class="warn__ph">IMG · stage-2-redness</span><img src="assets/img/stage-2-redness.webp" alt="붉고 예민해진 피부" onerror="this.remove()"></figure>
+        <figure class="warn__slide" data-i="2"><span class="warn__ph">IMG · stage-3-wrinkle</span><img src="assets/img/stage-3-wrinkle.webp" alt="건조 잔주름이 생긴 피부" onerror="this.remove()"></figure>
+        <span class="warn__tag glass"><b id="warnTagNo">STAGE 1</b><span id="warnTagTx">당김 · 각질 들뜸</span></span>
+      </div>
+
+      <ol class="warn__list" id="warnList">
+        <li class="wrow is-open reveal" data-i="0">
+          <button type="button" aria-expanded="true"><span class="wrow__t"><small>STAGE 1</small><b>당김 · 각질 들뜸</b></span><i class="wrow__go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></i></button>
+          <p>세안 후 당김이 오래가고 화장이 뜨기 시작해요. 이 시기가 가장 쉽게 되돌릴 수 있는 때예요.</p>
+        </li>
+        <li class="wrow reveal" data-i="1" style="--d:.08s">
+          <button type="button" aria-expanded="false"><span class="wrow__t"><small>STAGE 2</small><b>붉어짐 · 예민함</b></span><i class="wrow__go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></i></button>
+          <p>작은 자극에도 붉어지고 따가워져요. 평소 쓰던 제품이 갑자기 맞지 않기도 해요.</p>
+        </li>
+        <li class="wrow reveal" data-i="2" style="--d:.16s">
+          <button type="button" aria-expanded="false"><span class="wrow__t"><small>STAGE 3</small><b>건조 잔주름 · 탄력 저하</b></span><i class="wrow__go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></i></button>
+          <p>수분 부족이 길어지면 잔주름이 깊어지고 탄력이 떨어져요. 건조는 단순한 불편이 아니에요.</p>
+        </li>
+      </ol>
+    </div>
 
     <div class="bigstats">
       <div class="reveal"><strong data-count="7" data-suffix="명">7명</strong><span>10명 중 · 20~30대 여성이 느낀 ‘속건조’*</span></div>
